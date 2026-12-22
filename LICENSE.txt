@@ -1,0 +1,24 @@
+AI WINDOWS REHBERİ - SON KULLANICI LİSANS SÖZLEŞMESİ (EULA)
+Sürüm 1.0 - 2026
+
+1. LİSANS KAPSAMI
+   AI Windows Rehberi; Ücretsiz Topluluk Sürümü ve ticari lisanslı sürümler
+   (Pro Kişisel, Aile & Ebeveyn, Kurumsal) olarak sunulur.
+   Ticari lisans satın alan kullanıcıya, lisans süresince yazılımı ilgili
+   planda belirtilen Windows bilgisayarlarda kullanma hakkı verilir.
+
+2. KULLANICI ÖZGÜRLÜĞÜ VE GİZLİLİK TAAHHÜDÜ
+   - Yazılım kullanıcıların kişisel dosyalarını, şifrelerini veya kimlik
+     bilgilerini izinsiz toplamaz ve üçüncü taraflarla paylaşmaz.
+   - Tüm sistem değişiklikleri kullanıcının açık onayı ile yapılır.
+
+3. FİKRİ MÜLKİYET VE KISITLAMALAR
+   - Ticari lisans anahtarları kopyalanamaz, yetkisiz olarak çoğaltılamaz
+     veya tersine mühendislik ile lisans mekanizması atlatılamaz.
+   - Topluluk tarafından önerilen iyileştirmeler yalnızca proje sahibinin
+     onayı ve tam kalite testlerinden geçtikten sonra resmi sürümlere eklenir.
+
+4. SORUMLULUK SINIRI
+   Yazılım, sistem değişikliklerinden önce yedek ve geri alma mekanizması
+   sunar; ancak kritik sistem işlemlerinden önce önemli kişisel verilerin
+   yedeklenmesi kullanıcının sorumluluğundadır.
