@@ -1,0 +1,35 @@
+name: Aylık İstatistik Birleştirme ve Yayın Öncesi Doğrulama (Sahip Onaylı)
+
+on:
+  schedule:
+    # Her ayın 1'inde UTC 03:00'te yalnızca doğrulama ve taslak oluşturur;
+    # proje sahibinin onayı olmadan yeni özellik veya sürüm YAYINLAMAZ.
+    - cron: '0 3 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Anonim istatistikleri birleştir (taslak)
+        run: python -W error::DeprecationWarning scripts/aggregate_community_stats.py
+
+      - name: Yayın öncesi uçtan uca kendi kendini test et (Hata varsa durdur)
+        run: python -W error::DeprecationWarning tests/e2e_self_test.py
+
+      - name: Sahip onayı için birleştirilmiş veriyi artifact olarak sakla (otomatik push yapma)
+        uses: actions/upload-artifact@v4
+        with:
+          name: monthly-community-update-draft
+          path: data/community_learned.json
