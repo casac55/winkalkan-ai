@@ -35,9 +35,11 @@ Bilgisayar kullanmaya yeni başlayanlar, çocuklar, yaşlılar ve Windows sorunl
 | Öncelikli Güncelleme & Ticari Kullanım Hakkı | — | ✓ | ✓ | ✓ |
 
 ### Lisans Satın Alma & Etkinleştirme
-1. GitHub depo sayfasındaki **Sponsor** düğmesinden (veya belirlediğiniz Gumroad / LemonSqueezy / Stripe bağlantısından) planınızı seçin.
+👉 **[GitHub Sponsors Üzerinden Lisans Satın Al (casac55)](https://github.com/sponsors/casac55)**
+
+1. Yukarıdaki bağlantıdan veya depo sayfasındaki **Sponsor** düğmesinden planınızı seçip ödemeyi tamamlayın.
 2. Satın alma sonrası e-postanıza gelen **HMAC-SHA256 imzalı lisans anahtarını** (`AIWR-FAM-...`) kopyalayın.
-3. Uygulamada **Ayarlar & Lisans** sekmesine girip anahtarı yapıştırın (çevrimdışı da doğrulanır!).
+3. Uygulamada **Diğer Araçlar → Ayarlar & Lisans** sekmesine girip anahtarı yapıştırın (çevrimdışı da doğrulanır!).
 
 ---
 
