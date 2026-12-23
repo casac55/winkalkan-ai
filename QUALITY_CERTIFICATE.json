@@ -1,7 +1,7 @@
 {
   "product": "WinKalkan AI",
   "version": "3.2.0",
-  "certified_at_utc": "2026-12-22T10:45:57Z",
+  "certified_at_utc": "2026-12-23T07:11:53Z",
   "status": "PASSED",
   "checks_passed": 16,
   "checks": [
@@ -24,9 +24,9 @@
   ],
   "zero_third_party_deps": true,
   "zero_deprecation_warnings": true,
-  "files_verified": 29,
+  "files_verified": 30,
   "sha256_manifest": {
-    ".github/FUNDING.yml": "2fcf11fdf4451b95ed5259e2e82fa088f8a1fd51d05586d3ae23380b020e80df",
+    ".github/FUNDING.yml": "2c4673bc69261c7b23aadcaa06c7a70cad61022390cdff2ee0f3c271ab034434",
     ".github/workflows/monthly-stats-merge.yml": "280071d1f88ceeb92e8cf74e9bf0530dee9760c5a6492ed1d89ec99794134eed",
     "actions_engine.py": "f50c4528b8aaf44d08befd00c6562ba407b302e203d1ae72808b50545588bad7",
     "admin_service.py": "2c03a3458e65c40ddbfd698b06460c4b23ee3afddf792e8fe81c566df4a2db3f",
@@ -45,13 +45,14 @@
     "license_manager.py": "150df74134ba6f21792214f833cc146c3115769e44053a0d1155c8318e7f7c5e",
     "monitor_service.py": "303bc289dec64abddb8db361d8f47a68c4136fb6ab5758be49235e2f1da9407a",
     "parental_control.py": "16907cd77a848e9915ec198b83f16d882234317f8d66121091dbe977cd6b5278",
+    "release/SHA256SUMS.txt": "d76d3b2ea2648df24f16685bc4ddb47e16c691116dda37f59fe7aae2f66e0668",
     "requirements.txt": "2b1bc2d70a923b246515571eb8753d961003341a28140f77e2198f62ec321abe",
     "safety.py": "c42c838c134090349e9357db0d392921bb8fa5a1816658c537773b90bb6fe637",
     "scripts/aggregate_community_stats.py": "925ddc0c7e2ad94e3d547feceec450686510df458e2660fa48136dc832cbc94b",
     "scripts/generate_license_key.py": "5f635662a6138df09e48cc17da28ba438fb9fca7f67f439a563a2e90e55a396f",
     "scripts/quality_certificate.py": "d1315926659b5875eea52d33f48173a5299da52e2ebf80fe422e731739f48a21",
     "static/app.js": "c5649f0dd1c23e6bfa89adf30b3365fc03784df193e43ad003535894d94c757a",
-    "static/index.html": "c752c217f84da55333ed2164efd6a0c0d7d55088570d7aaebf4642f6fe256fac",
+    "static/index.html": "d25c4ce2b564b3fa036bca30a57020a19f8fbb16f9ae71ac6c246da819d0c07e",
     "static/styles.css": "0510d76eb4c481c614419fd0efce67499a71973486ca7741ef65743c87f0e51f",
     "tests/e2e_self_test.py": "6404c7fe342037c2b0d9a56878cb332ca09a6e1c18be5d5157f2dec24e07a152",
     "tray_helper.py": "6276a6bf763a13388e971544486f5043edd8f0b97f715ac36bb5f86534b4963c"
